@@ -1,0 +1,6 @@
+{
+  "name": "MomCare",
+  "description": "MomCare – A beautiful, premium visual assistant for school teachers and mothers featuring class organizers, daily planners, memory vaults, and household expense trackers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
